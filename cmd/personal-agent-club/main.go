@@ -26,7 +26,7 @@ import (
 // version may be set at build time (-ldflags "-X main.version=..."); by default it is the manifest's.
 var version = ""
 
-const usage = `personal-agent-club: personal agents as one source, for Persona and the Lark gateway.
+const usage = `personal-agent-club: your personal agents in one place, for Persona and the Lark gateway.
 
 Usage:
   personal-agent-club                       run as a Persona extension (the hub starts it this way)
